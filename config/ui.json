@@ -1,0 +1,103 @@
+{
+  "components": [
+    {
+      "type": "QHBoxLayout",
+      "name": "hBoxLayout_1",
+      "components": [
+        {
+          "type": "QLabel",
+          "name": "label_1",
+          "text": "ID：",
+          "max_height": 40
+        },
+        {
+          "type": "QLabel",
+          "name": "label_id",
+          "text": "label_id",
+          "min_width": 150
+        },
+        {
+          "type": "QLabel",
+          "name": "label_2",
+          "text": "source："
+        },
+        {
+          "type": "QLabel",
+          "name": "label_2",
+          "text": "label_source",
+          "min_width": 150
+        },
+        {
+          "type": "Spacer_horizontal",
+          "name": "Spacer_horizontal_1"
+        },
+        {
+          "type": "QLabel",
+          "name": "label_3",
+          "text": "进度："
+        },
+        {
+          "type": "QSpinBox",
+          "name": "spinBox_current_index",
+          "range_min": 1,
+          "range_max": 100,
+          "value": 1,
+          "style": "QSpinBox{border:1px solid #242424;}\nQSpinBox::up-button,QSpinBox::down-button{width:0px;}"
+        },
+        {
+          "type": "QLabel",
+          "name": "label_total_length",
+          "text": "label_total_length",
+          "max_height": 40
+        }
+      ]
+    },
+    {
+      "type": "QHBoxLayout",
+      "name": "hBoxLayout_2",
+      "components": [
+        {
+          "type": "QLabel",
+          "name": "label_4",
+          "text": "文章（passage）：",
+          "max_height": 40
+        },
+        {
+          "type": "QPushButton",
+          "name": "pushButton_1",
+          "text": "原文"
+        },
+        {
+          "type": "QPushButton",
+          "name": "pushButton_2",
+          "text": "翻译"
+        },
+        {
+          "type": "QCheckBox",
+          "name": "checkBox",
+          "text": "自动翻译"
+        },
+        {
+          "type": "Spacer_horizontal",
+          "name": "Spacer_horizontal_1"
+        }
+      ]
+    },
+    {
+      "type": "QHBoxLayout",
+      "name": "hBoxLayout_1",
+      "components": [
+        {
+          "type": "QTextBrowser",
+          "name": "textBrowser_1",
+          "text": "textBrowser_1"
+        },
+        {
+          "type": "QTextBrowser",
+          "name": "textBrowser_2",
+          "text": "textBrowser_2"
+        }
+      ]
+    }
+  ]
+}
